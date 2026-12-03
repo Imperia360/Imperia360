@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-01T23:48:46.236Z",
+  "lastRun": "2026-12-03T04:56:14.576Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1478,
+    "offersRead": 1515,
     "matched": 2,
-    "newCandidates": 1476,
-    "needsReview": 1476,
+    "newCandidates": 1513,
+    "needsReview": 1513,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -14707,6 +14707,376 @@
       "sourceUrl": "https://mercurylatam.com/product/reflector-led-tableta-promax-l-profesional",
       "consultedAt": "2026-12-01T23:47:18.349Z",
       "originalProductName": "REFLECTOR LED TABLETA PROMAX L/PROFESIONAL",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/categoria-producto/herramientas-de-sujecion-y-ferreteria/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Herramientas de sujeción y ferretería al por mayor en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/categoria-producto/tornilleria-y-fijaciones/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "TORNILLERIA Y FIJACIONES al por mayor en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/categoria-producto/herramientas/page/5/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Herramientas al por mayor en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/categoria-producto/tornillo-tornilleria-industrial-tuercas-y-arandelas/tornillo-tornilleria-para-estructura-liviana/tornillo-tornillo-drywall-punta-broca-con-aleta/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Tornillo Tornillo drywall punta broca con aleta",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/categoria-producto/herramienta-manual/herramienta-de-fijacion-y-golpe/clavadoras/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Clavadoras",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/griferia/griferia-lavaplatos.html",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Grifería lavaplatos - Grifería - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-coval",
+      "sourceUrl": "https://coval.com.co/pdfs/listasprecios/ult_varios.pdf",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Lista de Precios- ProductosVarios",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-coval",
+      "sourceUrl": "https://coval.com.co/pdfs/listasprecios/ult_itwcolombia.pdf",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "BOGOTÁ – CUNDINAMARCA – BOYACÁ – META – VALLE DEL CAUCA – EJE CAFETERO",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/collections/accesorios?page=3",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "ACCESORIOS – Page 3",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/collections/herramientas-inalambricas/products/combo-20v-x3-pzs-taladro-percutor-1-2-66nm-pulidora-4-1-2-rotomartillo-sds-plus-2-5j-incluye-2-baterias-4-0ah-cargador-10-discos-de-corte-y-47-accesorios?_fid=a520f32da&_pos=63&_ss=c",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "COMBO 20V X3 PZS: TALADRO PERCUTOR 1/2 66NM + PULIDORA ...",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/marca/gerfor/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "GERFOR",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-rhino",
+      "sourceUrl": "https://rhino.com.co/tienda/page/2/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Tienda - Página 2 de 410",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/shop/page/4/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Nuestros Productos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/escalera-de-extension-28-peldanos-tipo-iii",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Escalera de extension 28 peldaños, tipo III",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/caja-para-herramienta-de-23-con-ruedas-y-mango-telescopico",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Caja para herramienta de 23″ con ruedas y mango telescópico",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/juego-de-15-brocas-y-cinceles-sds-plus-en-estuche",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Juego de 15 brocas y cinceles SDS plus en estuche",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/juego-de-tarrajas-para-tubo-4-piezas-de-1-2-a-1-sistema-matraca/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Juego de tarrajas para tubo 4 piezas, de 1/2\" a 1\", sistema matraca - Sociedad Ferretera MG",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/juego-de-destornilladores-rojos-1000-v-combinados-8-piezas-urrea",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Juego de destornilladores rojos 1000 V combinados, 8 piezas Urrea",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/llave-hexagonal-corta-tipo-t-4-mm-urrea",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Llave hexagonal corta tipo “T” 4 mm Urrea",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/producto/cortafrio-7-truper-12349",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Cortafrío Truper 12349 de 7 pulgadas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product/tanque-cilindrico-horizontal-10000-litros-rotoplast",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Tanque Cilíndrico Horizontal 10000 Litros – Rotoplast",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product/tanque-conico-500-litros-k",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Tanque Cónico 500 Litros – K",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tuercasypernos",
+      "sourceUrl": "https://tuercasypernos.co/products/wasa",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "ARANDELA RESORTE 1 ASME B 18.21.1",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-surtilight",
+      "sourceUrl": "https://surtilight.com/collections/iluminacion-led-cocina",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Iluminación LED para Cocina: Cintas, Spots y Paneles",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/categoria/iluminacion-interior/luminarias-led-iluminacion-interior/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Luminarias LED archivos - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/eterna/bombillo-eterna-panel-led-incrustar-18w/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Bombillo ahorrador Eterna panel Led de incrustar 18w",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/megalight/megalight-lampara-bombillo-led-ahorrador-15-watts",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Megalight lámpara bombillo led ahorrador 15 watts",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/productos/luminarias-led/exteriores-y-fachadas/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Iluminación LED para Exteriores y Fachadas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/en/productos/led-lamps/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "LED Lamps",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/catalogo-de-catalogos/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Catálogos de Iluminación LED | Sylvania Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/catalogo-proyectos/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Sylvania Colombia | Iluminación LED para Proyectos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bucaramanga-x-8465",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "PANEL DE INCRUSTAR LED 9W LUZ NEUTRA 4000K | BUCARAMANGA X",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/brighton-vi-8517",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "PANEL DE INCRUSTAR LED 6W LUZ DÍA 6500 K | BRIGHTON VI",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-philips-lighting",
+      "sourceUrl": "https://www.lighting.philips.com.co/prof/highlighted-products/trueforce-led-lamps",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Iluminación LED TrueForce: sustitución de luces HID | Philips lighting",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/proveedor-de-luces-led/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "▷▷ PROVEEDOR DE LUCES LED 2026 (Por Mayor) Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/precio/luminarias-interiores/bombillas-luz-fria/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Bombillas Led Luz Fria | 2026 | Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mercury-latam",
+      "sourceUrl": "https://mercurylatam.com/ahorra-mas-con-mercury-iluminacion-led/",
+      "consultedAt": "2026-12-03T04:54:49.120Z",
+      "originalProductName": "Ahorra Energía con Mercury: Iluminación LED Eficiente",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
