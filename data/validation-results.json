@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-03T04:56:14.576Z",
+  "lastRun": "2026-12-04T05:55:01.453Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1515,
+    "offersRead": 1545,
     "matched": 2,
-    "newCandidates": 1513,
-    "needsReview": 1513,
+    "newCandidates": 1543,
+    "needsReview": 1543,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -15077,6 +15077,306 @@
       "sourceUrl": "https://mercurylatam.com/ahorra-mas-con-mercury-iluminacion-led/",
       "consultedAt": "2026-12-03T04:54:49.120Z",
       "originalProductName": "Ahorra Energía con Mercury: Iluminación LED Eficiente",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sofalca",
+      "sourceUrl": "https://sofalca.com/collections/all",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Productos - Sofalca",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/categoria-producto/tornillo-tornilleria-industrial-tuercas-y-arandelas/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Tornillo Tornillería Industrial, Tuercas y Arandelas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://www.mundialdetornillos.com/catalogo/tornillos-hexagonales-grado-5",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Tornillos Hexagonales Grado 5 | Mundial de Tornillos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-777",
+      "sourceUrl": "https://pernosryr.cl/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Pernos y Tornillos | Pernos RyR – Expertos en Fijaciones Chile",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://ferreco.com/inicio/6655-paquete-x-50-unidades-tornillo-hexagonal-14-x-1-12-.html",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Paquete x 50 unidades Tornillo Hexagonal 1/4 x 1  1/2",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/herramientas/manuales/pala-carbonera-5503-sin-cabo.html",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Pala Bellota Carbonera 5503 Sin Cabo - Herramientas Manuales",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://qa.aws.corbeta.com.co/ferreteria/materiales-industriales/adhesivos.html",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Adhesivos - Materiales Industriales - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/tuberia/codo-sanit-cxe-2plg.html",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Codo Sanitario Cxe 2 Pulgadas Gerfor - Tubería - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/llaves-b-fija-cr-van-16mm-17mm73640235",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Llaves B.Fija Cr.Van.16Mm-17Mm(73640235)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/collections/herramientas-manuales?page=7",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Herramientas Manuales — Página 7",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/products/rache-inalambrico-3-8-20v-incluye-copa-13-17-19-bateria-y-cargador-no-incluido-super-total-tdrli206521",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "RACHE INALAMBRICO 3/8 20V INCLUYE COPA 13 17 19 BATERIA Y CARGADOR NO INCLUIDO SUPER TOTAL (TDRLI206521)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/categoria-producto/discos-y-brocas/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "DISCOS Y BROCAS | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/marca/bellota/?product_brand=emtop&yith_wcan=1",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "EMTOP | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/producto/broca-muro-extralarga-incolma-1-2/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "BROCA MURO EXTRALARGA INCOLMA 1/2 | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/categoria-producto/pinturas-y-accesorios/aerosoles/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Aerosoles – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/collections",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Catálogo de tubería PVC, polietileno, hierro dúctil y medición - Global Tools",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/dado-largo-cuadrante-de-1-2-12-puntas-metrico-22-mm-urrea",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Dado largo cuadrante de 1/2″, 12 puntas, métrico, 22 mm Urrea",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/selector-de-curvas/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Encuentra tu bomba por caudal y presión · +2.700 referencias",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/producto/controlador-inteligente-multifuncion-una-bomba-trifasico-5-0-7-5-hp-220-vac-25-amp-hydrosmart-l931-evolution-33811/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Controlador Inteligente Multifunción HydroSmart 7.5 Hp 🔧",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product-category/tejas/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Tejas – Tustechos.com",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-luis-penagos",
+      "sourceUrl": "https://ferreterialuispenagos.com/marca/total-tools/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Total Tools",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-luis-penagos",
+      "sourceUrl": "https://ferreterialuispenagos.com/marca/bosch-herramientas-y-accesorios/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Herramientas y accesorios Bosch",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/panel-led-48w-plano-luz-blanca-30x120cm/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Panel LED 48W Plano Luz Blanca 30X120Cm - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/panel-led-18w-lb-20-5-ilm-eco/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Panel Led Incrustar 18W Luz Blanca - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-strom",
+      "sourceUrl": "https://www.grupostrom.com/producto/bombillo-e27-5w",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "BOMBILLO STROM 5W E27",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/megalight/megalight-bombillo-lampara-led-3u-12-watts",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Megalight Bombillo lámpara led 3U 12 watts",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/productos/luminarias-led/alumbrado-publico/",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "Luminarias LED para Alumbrado Público",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/altair-i-9339",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "BALA DE TECHO LED 8W LUZ CÁLIDA 3000K | ALTAIR I",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/ydled-101-7-5w-30b-9561",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "BALA DE TECHO LED 7.5W LUZ CÁLIDA 3000K |",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/magnet-suspend-cil-ii-9367",
+      "consultedAt": "2026-12-04T05:53:37.552Z",
+      "originalProductName": "LUMINARIO COLGANTE PARA RIEL MAGNETICO TECNOLITE LED 2W LUZ CÁLIDA 3000K | MAGNET SUSPEND CIL II",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
