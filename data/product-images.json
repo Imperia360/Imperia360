@@ -25720,6 +25720,19 @@
       "publishable": true
     },
     {
+      "productId": "hist-IMP-00718-r01",
+      "sku": null,
+      "manufacturerReference": null,
+      "supplierReference": null,
+      "imageUrl": "https://imsucol.com/wp-content/plugins/imsucol-sitio/assets/img/og-imsucol.jpg",
+      "sourcePage": "https://imsucol.com/",
+      "source": "imsucol.com",
+      "match": "source page identity matched by SKU/reference or product-name evidence; og:image extracted",
+      "verifiedAt": "2026-12-04",
+      "verificationStatus": "verified_source_image",
+      "publishable": true
+    },
+    {
       "productId": "hist-IMP-00723",
       "sku": null,
       "manufacturerReference": null,
