@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-04T05:55:01.453Z",
+  "lastRun": "2026-12-07T16:56:44.689Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1545,
+    "offersRead": 1653,
     "matched": 2,
-    "newCandidates": 1543,
-    "needsReview": 1543,
+    "newCandidates": 1651,
+    "needsReview": 1651,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -15377,6 +15377,1086 @@
       "sourceUrl": "https://tecnolitecolombia.co/producto/magnet-suspend-cil-ii-9367",
       "consultedAt": "2026-12-04T05:53:37.552Z",
       "originalProductName": "LUMINARIO COLGANTE PARA RIEL MAGNETICO TECNOLITE LED 2W LUZ CÁLIDA 3000K | MAGNET SUSPEND CIL II",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/categoria-producto/herramientas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Herramientas al por mayor en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/producto/tornillo-st3-9x10-uth2130016-sp-54-2/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornillo ST3.9X10 (UTH2130016-SP-54) | Roxvan",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/producto/tornillo-con-arandela-plastica-uth2130016-sp-50-2/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornillo con Arandela Plastica (UTH2130016-SP-50) | Roxvan",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/productos-esenciales-ferreteria-hogar-colombia-2026/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "9 productos esenciales de ferretería y hogar en Colombia (2026)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sofalca",
+      "sourceUrl": "https://sofalca.com/pages/mayoristas-sofalca",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Mayoristas Sofalca",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sofalca",
+      "sourceUrl": "https://sofalca.com/products/martillo-hierro",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Martillo hierro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/producto/tornillos-tornillo-cilindrico-phillips-zincado-negro-cod-1190020/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornillos Tornillo cilíndrico phillips zincado negro. Cód 1190020",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/tornillo-para-hormigon-de-fischer-ultracut/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornillo para hormigón de fischer UltraCut - MUNDIAL DE TORNILLOS®️",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://www.mundialdetornillos.com/catalogo/regla-tornillera",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Regla Tornillera Mundial de Tornillos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://www.mundialdetornillos.com/catalogo/broca-para-centrar",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "BROCA PARA CENTRAR",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/quienes-somos/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "¿Quienes somos? - MUNDIAL DE TORNILLOS®️",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/conocenos/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Nuestra historia - MUNDIAL DE TORNILLOS ...",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-777",
+      "sourceUrl": "https://tornillosyherramientas777.com/sobre-nosotros-tornillosyherramientas777-bogota",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Sobre Nosotros",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-777",
+      "sourceUrl": "https://tormejia777.com/tornilleria/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornilleria > Tornillos y Herramientas Mejía 777",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-777",
+      "sourceUrl": "https://chazosytornillos.com/tornillos",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Nuestros productos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tyt",
+      "sourceUrl": "https://www.tornillosytuercas.co/products/arandela-milimetrica-inoxidable",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Arandela Milimétrica Inoxidable",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://tormejia777.com/tornilleria/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornilleria > Tornillos y Herramientas Mejía 777",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://chazosytornillos.com/tornillos",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Nuestros productos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://tornillo.com.co/producto/tornillo-extraplano-phill-punta-broca-8-x-1-2-x-100-unidades/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tornillo Extraplano phill punta broca 8 x 1/2 x 100 unidades - La Feria Del Tornillo",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.homecenter.com.co/homecenter-co/category/cat10730/remaches-y-tornillo-para-metal/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Remaches y Tornillo para Metal - Homecenter",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.ingcoherramientascolombia.com/products/ingco-set-destornillador-multipuntas-31pc-hksdb0318",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Destornillador Multipuntas INGCO 31 Piezas HKSDB0318",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/materiales-industriales/pinturas/pint-super-master-bco-5gl.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Pintura Corona Super Master Blanco Tipo II (5 Gl) - Pinturas - Materiales Industriales - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/tuberia/sanitaria/tuberia-sanitaria/tubo-sanitario-6-m-2.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubo Sanitario Gerfor ( 6 M.) 2\" - Tuberia sanitaria - Tubería Sanitaria - Tubería - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/tuberia/tuberia-presion/union-presion-1-2-x-100.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Union Presion Gerfor 1/2 Pulgadas x100",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/tuberia/sanitaria/tuberia-sanitaria/tubo-sanitario-6-m-1-1-2.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubo Sanitario Gerfor ( 6 M.) 1 1/2 pulgadas - Tuberia sanitaria - Tubería Sanitaria - Tubería - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-coval",
+      "sourceUrl": "https://coval.com.co/salonferretero-2/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Coval Comercial S.A.S",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/abrazadera-galapago",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Abrazadera Galapago",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/acople-con-registro-sanitario-de-40-cms",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Acople con registro sanitario de 40 cm",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/collections/para-plomeros?page=4",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Para Plomeros — Página 4",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/collar-d-sencillo-de-63mm-2-x-1",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Collar D.Sencillo De 63Mm 2 X 1\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/collar-d-sencillo-de-25mm-x-3-4",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Collar D. Sencillo De 25Mm X 3/4\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/collections/herramientas-manuales?page=4",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Herramientas Manuales — Página 4",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/products/combo-20v-taladro-1-2-66nm-atornillador-impacto-1-4-285nm-2-bat-2-0ah-cargador-y-accesorios",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "COMBO 20V TALADRO 1/2\" 66NM + ATORNILLADOR IMPACTO 1/4\" 285NM + 2 BAT. 2.0AH, CARGADOR Y ACCESORIOS",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/products/taladro-20v-3-8-sin-percutor-1-bateria-1-cargador-inteligente",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "TALADRO 20V (3/8\") + 1 BATERIA 1,5AH SIN PERCUTOR / SUPER SELECT (TOTAL)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/products/taladro-atornillador-1-2-20v-55nm-1-bateria-2-0ah-cargador-47-accesorios-total",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "TALADRO ATORNILLADOR 1/2\" 20V 55NM 1 BATERIA 2.0AH CARGADOR 47 ACCESORIOS (TOTAL)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/nosotros/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Nosotros | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/formulario-credito/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Formulario crédito | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/politicas-de-garantias/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Políticas de garantías | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/politicas-de-tratamiento-de-datos/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Políticas de tratamiento de datos | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/terminos-y-condiciones/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Términos y condiciones | Ferretería Mauro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferrefacil",
+      "sourceUrl": "https://ferrefacil.com.co/hola-mundo/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "¡Hola, mundo! – Ferretería y material para construcción | Ferrefácil Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferrefacil",
+      "sourceUrl": "https://ferrefacil.com.co/blog/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Blog – Ferretería y material para construcción | Ferrefácil Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/producto/copas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Copas – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/producto/puntas-montadas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Puntas Montadas – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/producto/ruedas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Ruedas – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/como-pedir-una-cotizacion/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "¿Cómo pido una cotización en la página? – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "https://proim.com.co/web/images/proveedores/catalogos/carborundum.pdf",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "SAINT-GOBAIN Introducción",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "http://proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page58.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Page 58 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "http://proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page23.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Page 23 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "https://www.proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page41.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Page 41 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-cencoelectricos",
+      "sourceUrl": "https://www.cencoelectricos.com/producto/breakers-industriales",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Breakers industriales",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-profesionales-industriales/manual/llave-fija/llave-boca-fija-pulgadas-stanley/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Llave Boca Fija Pulgadas Stanley | PaloquemaoOnline",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-profesionales-industriales/inalambrico/taladro/taladro-inalambrico-pretul-29975-12-v-3-8",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Taladro Inalambrico Pretul 29975 12 V 3/8",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-profesionales-industriales/manual/llave-fija/llave-b-fija-gordon-9-16-x-5-8-original/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Llave Boca Fija Gordon 9/16 x 5/8 Original Industrial",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde-21-200-psi",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubería PVC presión RDE 21 de 200 PSI",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde-35-5-125-psi",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubería RDE 35.5 PVC presión 125 PSI, 3 y 4\" | Precio - Global Tools",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde-26-160-psi",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubería PVC presión RDE 26 de 160 PSI",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde11-400psi-3-4",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubería PVC presión RDE 11 de 400 PSI de 3/4\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde-9-500-psi-de-1-2",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tubería PVC presión RDE 9, 500 PSI, de 1/2\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/caja-herramientas-plastica-con-broches-plasticos-19x10-urrea",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Caja herramientas plástica con broches plásticos 19″x10″ Urrea",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/escalera-tubular-plegable-2-peldanos",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Escalera tubular plegable 2 peldaños",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/pinza-para-electricista-con-doble-plastisol-de-7-corte-lateral-foy",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Pinza para electricista con doble plastisol de 7″, corte lateral Foy",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/caja-herramientas-plastica-con-broches-metalicos-y-charola-26x10x10-urrea",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Caja herramientas plástica con broches metálicos y charola 26″x10″x10″ Urrea",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/escalera-tubular-plegable-1-peldanos",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Escalera tubular plegable 1 peldaños",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/escalera-tubular-plegable-4-peldanos",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Escalera tubular plegable 4 peldaños",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product-category/herramientas-y-maquinas/page/14/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Herramientas y Maquinas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/producto/interruptor-automatico-de-presion-norris-110-220vac-30-amp-conexion-g1-ip65-10bar-hasta-2hp-nrip30a12",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Interruptor automatico de presión Norris | 110/220vac | 30 Amp | Conexión G1″ | IP65 | 10bar | Hasta 5Hp | NRIP30A12",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/bombas/multietapas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Bombas multietapas vertical y horizontal · 349 con precio",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/bombas/lapicero/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Bombas tipo lapicero: 433 modelos con precio en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/catalogo/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Catálogo",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/categoria-producto/ferreteria/abrasivos-y-pinturas/discos-corte-pulido-lijado/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Discos de corte, pulido y lijado",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/categoria-producto/ferreteria/adhesivos/cintas-adhesivas-y-tecnicas/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Cintas adhesivas y técnicas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/shop/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Shop",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product/teja-metalica-espanola-calibre-30",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Teja Metálica – Española – Calibre 30",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tuercasypernos",
+      "sourceUrl": "https://tuercasypernos.co/products/arandela-industrial-3-8-calibre-1-8",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "ARANDELA INDUSTRIAL 3/8\" CALIBRE 1/8\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tuercasypernos",
+      "sourceUrl": "https://tuercasypernos.co/products/arandela-plana-7-16-galvanizada-paquete-x-100-unidades",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "ARANDELA PLANA 1/2\" GALVANIZADA - PAQUETE X 100 UNIDADES",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-abacol",
+      "sourceUrl": "https://www.abacol.co/index.html",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Abacol Tejas y Drywall - (601) 4824130 - 3202751705",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-shoppingpaint",
+      "sourceUrl": "https://shoppingpaint.com/inicio-shoppingpaint/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Shopping Paint Distribuidor de Pinturas No. 1 en colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-surtilight",
+      "sourceUrl": "https://surtilight.com/products/panel-led-60x60-6500k",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Panel LED para Techo 60x60 cm 48W 6500K Incrustar Plafón",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/panel-led-24w-cuadrado-luz-blanca",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "LED Cuadrado Incrustar 24W Luz Blanca",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/reflector-led-10w-solar-con-sensor-de-movimiento-luz-blanca/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Reflector LED 10W Solar con Sensor de Movimiento Luz Blanca - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/luminaria-lineal-led-24w-luz-blanca-e27/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Luminaria Lineal Led 24W Luz Blanca E27 - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/alumbrado-publico-exterior-30w-con-fotocelda-lb-ilumax",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Luminaria Alumbrado Exterior LED 30w Luz Blanca Con Fotocelda",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bioled",
+      "sourceUrl": "https://bioled.com.co/producto/panel-cuadrado-de-sobreponer/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Panel LED cuadrado de sobreponer - BIOLED",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-strom",
+      "sourceUrl": "https://www.grupostrom.com/producto/panel-strom-24w-red-inc-6500k",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "PANEL STROM 24W REDONDO INCRUSTAR",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-urbanlights",
+      "sourceUrl": "https://urbanlights.com.co/iluminacion-consumo-masivo/tubos-led/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "UrbanLights Colombia |   Tubos LED",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-urbanlights",
+      "sourceUrl": "https://urbanlights.com.co/producto/bombillos-led",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Bombillos LED",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-urbanlights",
+      "sourceUrl": "https://urbanlights.com.co/producto/paneles-led",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Paneles LED",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/eterna/eterna-bombillos-led-recargables-ahorradores",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "ETERNA bombillos led recargables ahorradores",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/eterna/bombillo-led-eterna-5watt-ahorra-88-por-ciento",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Bombillo led Eterna 5w ahorra 88%",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/megalight/megalight-bombillo-led-ahorrador-12-watts",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Megalight Bombillo led ahorrador 12 watts",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/megalight/megalight-lampara-bombillo-led-ahorrador-luz-blanca-20-watts",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Megalight lámpara bombillo led ahorrador luz blanca 20 watts",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/tienda/sex-power-eterna-megalight-onlybaby-protedent-bestway/eterna/bombillo-led-eterna-ahorrador-12w-en-altino-medellin",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Bombillo Eterna led ahorrador 12w en Altino Medellín",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/en/productos/sylvania-start/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Sylvania START",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/en/productos/led-lamps/led-toledo/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Sylvania Colombia | LED Lighting for Projects",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bombillo-par30-8644",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "BOMBILLO PAR 30 LED 8W LUZ DÍA 6500K |",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bucaramanga-viii-8447",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "PANEL DE INCRUSTAR LED 18W LUZ NEUTRA 4000K | BUCARAMANGA VIII",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/brighton-vi-8654",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "PANEL EMPOTRADO LED 6W | BRIGHTON VI",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/atik-ii-8485",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "DOWNLIGHT DIMERIZABLE LED 13W LUZ SELECCIONABLE (2700K - 4000K - 65000) | ATIK II",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/atik-iv-9487",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "DOWNLIGHT DIMERIZABLE LED 20W LUZ SELECCIONABLE (3000K - 4000K - 6500K) | ATIK IV",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/atik-iii-8503",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "DOWNLIGHT DIMERIZABLE LED 16W LUZ SELECCIONABLE (2700K - 4000K - 6000K) | ATIK III",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-philips-lighting",
+      "sourceUrl": "https://www.lighting.philips.com.co/prof/highlighted-products/master-connect",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Philips MasterConnect LEDlamps | Philips lighting",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/iluminacion-led/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Iluminación LED | 2026 | Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/lamparas-led/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "▷▷ Lámparas Led: Techo, Sobreponer, Redonda y más (2026) Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/precio/tira-led-neon/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Tiras Neon Led | 2026 | Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/precio-bombillas-led/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "Precio Bombillas LED | 2026",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mercury-latam",
+      "sourceUrl": "https://mercurylatam.com/iluminacion-mercury-mas-luz-menos-consumo/",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "iluminación mercury más luz con menos consumo para hogares",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mercury-latam",
+      "sourceUrl": "https://mercurylatam.com/product/panel-led-18w-8-blanco-redondo-6500k-incrustar",
+      "consultedAt": "2026-12-07T16:55:03.917Z",
+      "originalProductName": "PANEL LED 18W 8″” BLANCO REDONDO 6500K INCRUSTAR",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
