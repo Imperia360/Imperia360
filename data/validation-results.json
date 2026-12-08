@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-07T16:56:44.689Z",
+  "lastRun": "2026-12-08T16:38:59.240Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1653,
+    "offersRead": 1681,
     "matched": 2,
-    "newCandidates": 1651,
-    "needsReview": 1651,
+    "newCandidates": 1679,
+    "needsReview": 1679,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -16457,6 +16457,286 @@
       "sourceUrl": "https://mercurylatam.com/product/panel-led-18w-8-blanco-redondo-6500k-incrustar",
       "consultedAt": "2026-12-07T16:55:03.917Z",
       "originalProductName": "PANEL LED 18W 8″” BLANCO REDONDO 6500K INCRUSTAR",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/producto/tornillo-cabeza-hexagonal-sae-grado-8-unf-jdf-5-16-x-2-1-2/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Tornillo cabeza Hexagonal Sae Grado 8 Unf JDF 5/16 X 2 1/2",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tyt",
+      "sourceUrl": "https://www.tornillosytuercas.co/collections/tornillos",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Tornillos y Tuercas Co.",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/materiales-industriales/pinturas/impermeabilizante.html?dir=desc&order=position",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Impermeabilizantes - Pinturas - Materiales Industriales - Ferretería",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-coval",
+      "sourceUrl": "https://coval.com.co/tuberias-accesorios-y-geosistemas/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Tuberías, Accesorios y Geosistemas - Coval Comercial S.A.S",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/products/union-rapida-de-63-mm-x-2",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Union Rapida De 63 Mm X 2\"",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ferragro",
+      "sourceUrl": "https://www.ferragro.com/blogs/blog-ferragro-sector-agro-ferretero/herramientas-de-ferreteria-esenciales-para-tu-finca",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Herramientas de Ferretería Esenciales para tu Finca — Ferragro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-total",
+      "sourceUrl": "https://totalherramientas.com/products/combo-inalambrico-taladro-1-2-66-n-m-pistola-impacto-1-2-20v-405-n-m-incluye-2-baterias-2-0ah-1-cargador-y-accesorios-super-total-utckli20286",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "COMBO INALAMBRICO TALADRO 1/2\" 66 N.M + PISTOLA IMPACTO 1/2\" 20V 405 N.M INCLUYE 2 BATERIAS 2.0AH , 1 CARGADOR Y ACCESORIOS SUPER TOTAL (UTCKLI20286)",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-vimalum",
+      "sourceUrl": "https://www.accesoriosvimalum.com/cerraduras",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Chapa impacto o automatica, puertas y ventanas en aluminio",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "https://www.proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page12.html",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Page 12 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-rhino",
+      "sourceUrl": "https://rhino.com.co/tienda/page/2/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Tienda - Página 2 de 417",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/shop/page/13/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Nuestros Productos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/product/escalera-tubular-plegable-3-peldanos",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Escalera tubular plegable 3 peldaños",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/sistemas-de-bombeo/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Sistemas de bombeo de agua · Equipos completos con precio",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/accesorios-hidraulicos/cheques-valvulas-otros/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Válvulas flotadoras de bronce para tanque · Precio",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/producto/taladro-1-2-dewalt-percutor-dwd024",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Taladro percutor DEWALT DWD024 de 1/2″ y 710 W",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/producto/cortafrio-6-sata-70202/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Cortafrío de 6 pulgadas SATA 70202",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product/teja-fibra-de-vidrio-standing-seam-sencilla-2-0-mm",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Teja Fibra de Vidrio Standing Seam Sencilla 2.0 MM",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-abacol",
+      "sourceUrl": "http://www.abacol.co/assets/ft-402---pintuteja-(2).pdf",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "FT 402 - PINTUTEJA",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-surtilight",
+      "sourceUrl": "https://surtilight.com/collections/iluminacion-led-estudio",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Iluminación LED para Estudio y Oficina",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/panel-led-48w-plano-luz-blanca-30x120cm",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Panel LED 48W Plano Luz Blanca 30X120Cm",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-strom",
+      "sourceUrl": "https://www.grupostrom.com/producto/panel-strom-30x120-48w-3500k",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "PANEL STROM 30X120 48W",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-urbanlights",
+      "sourceUrl": "https://urbanlights.com.co/producto/reflectores-led-para-exteriores/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Reflectores LED para exteriores - Bogotá",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-altino",
+      "sourceUrl": "https://www.altino.com.co/etiqueta-producto/megalight/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Megalight archivos | Altino Tienda Digital",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/slim-12-9816",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "LINEAL ULTRA SLIM DIMERIZABLE PARA SOBREPONER O DESCOLGAR LED 12W LUZ CÁLIDA 3000K |",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/luminarias-led/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "▷▷ Luminarias LED Colombia: Interiores y Exteriores (2026) Ecolite",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/producto/bombillo-led-12w-lba6012w",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Bombillo LED 12W rosca E27 LBA6012W",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/precio/luminarias-interiores/bombilla-led-3000k/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Bombilla Led 3000k | 2026",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mercury-latam",
+      "sourceUrl": "https://mercurylatam.com/product-category/iluminacion/",
+      "consultedAt": "2026-12-08T16:37:25.834Z",
+      "originalProductName": "Iluminación Archives",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
