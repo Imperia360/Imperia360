@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-08T16:38:59.240Z",
+  "lastRun": "2026-12-09T18:55:29.891Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1681,
+    "offersRead": 1705,
     "matched": 2,
-    "newCandidates": 1679,
-    "needsReview": 1679,
+    "newCandidates": 1703,
+    "needsReview": 1703,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -16737,6 +16737,246 @@
       "sourceUrl": "https://mercurylatam.com/product-category/iluminacion/",
       "consultedAt": "2026-12-08T16:37:25.834Z",
       "originalProductName": "Iluminación Archives",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://mundialdetornillos.com/categoria-producto/herramienta-manual/prensas-de-sujecion/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Prensas De Sujeción",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tyt",
+      "sourceUrl": "https://www.tornillosytuercas.co/products/arandela-de-presion-zincada",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Arandela de Presión Zincada",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.tornillosytuercas.co/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Tornillos y Tuercas Co. | Venta en línea de tuercas y tornillos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.tornillosytuercas.co/collections/tornillos-rosca-total",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Tornillos Rosca Total – Tornillos y Tuercas Co.",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-vimalum",
+      "sourceUrl": "https://www.accesoriosvimalum.com/flexon",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Flexon | Vimalum",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/sobre-la-empresa/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Sobre la empresa – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/contactos/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Contactos – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sumivalle",
+      "sourceUrl": "https://www.sumivalle.com/categoria-producto/construccion/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Construcción – Ferretería Sumivalle",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "http://proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page22.html",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Page 22 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-proim",
+      "sourceUrl": "http://proim.com.co/web/modules/mod_flipbook_7/tmpl/files/basic-html/page18.html",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Page 18 - Catálogo Carborundum 2017",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/corte/roscado/machuelo-hss-unc-juego-mms/macho-para-roscar-hss-juego-en-milimetros",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Macho para roscar Hss Juego en milimetros",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-rhino",
+      "sourceUrl": "https://rhino.com.co/tienda/page/24/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Tienda - Página 24 de 410",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-rhino",
+      "sourceUrl": "https://rhino.com.co/tienda/page/3/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Tienda - Página 3 de 417",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/bombas/motores/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Motores para bomba de agua · +130 modelos con precio",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-bombeo",
+      "sourceUrl": "https://bombeo.co/categoria/bombas/perifericas/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Bombas periféricas de 0,5 a 2 HP · Precio en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product-category/tejas/?product_brand=tus-techos",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Tus Techos – Tustechos.com",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tuercasypernos",
+      "sourceUrl": "https://tuercasypernos.co/products/juego-machuelo-acero-carbon-14-p-1-5",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "JUEGO MACHUELO ACERO CARBON 14 P 1.5",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/panel-led-cuadrado-60x60-luz-blanca-48w",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "LED Cuadrado Plano 60X60 48W Luz Blanca",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/luminaria-alumbrado-publico-led-30w-luz-fresca",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Luminaria Alumbrado Público LED 30W Luz Fresca",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/productos/sylvania-start/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "Sylvania START | Soluciones de Iluminación LED",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sylvania",
+      "sourceUrl": "https://sylvania-colombia.com/productos/sylvania-start/led-panel-rd-sp-st/",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "LED Tortuga ST | Panel LED de Sobreponer para Interiores",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/domus-ii-9619",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "PANEL DE INCRUSTAR / COLGAR LED 45W LUZ DÍA 6500K | DOMUS II",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bucaramanga-viii-8432",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "PANEL DE INCRUSTAR LED 18W LUZ DÍA 6500K | BUCARAMANGA VIII | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/slim-48-8698",
+      "consultedAt": "2026-12-09T18:53:56.473Z",
+      "originalProductName": "LINEAL ULTRA SLIM DIMERIZABLE LED 48W LUZ NEUTRA 4000K |",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
