@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "lastRun": "2026-12-10T20:50:02.237Z",
+  "lastRun": "2026-12-11T21:56:32.833Z",
   "summary": {
     "sourcesChecked": 66,
-    "offersRead": 1717,
+    "offersRead": 1748,
     "matched": 2,
-    "newCandidates": 1715,
-    "needsReview": 1715,
+    "newCandidates": 1746,
+    "needsReview": 1746,
     "invalid": 0,
     "masterProducts": 1526,
     "automaticPublication": false
@@ -17097,6 +17097,316 @@
       "sourceUrl": "https://tecnolitecolombia.co/producto/brighton-vi-8517",
       "consultedAt": "2026-12-10T20:48:42.700Z",
       "originalProductName": "PANEL DE INCRUSTAR LED 6W LUZ DÍA 6500 K | BRIGHTON VI | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Ferretería y suministros al por mayor en Colombia | Roxvan",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-roxvan",
+      "sourceUrl": "https://roxvan.com/categoria-producto/ferreteria/page/2/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Ferreteria al por mayor en Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mundial",
+      "sourceUrl": "https://www.mundialdetornillos.com/catalogo/milimetrico-irizado",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Milimétrico Irizado | Mundial de Tornillos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-777",
+      "sourceUrl": "https://amarillasdelaconstruccion.com/comercio/tornillos-y-herramientas-777/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Tornillos y Herramientas 777",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.homecenter.com.co/homecenter-co/product/88809/tornillo-lamina-pan-philips-zincado-12x2-6-und-fixser/88809/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Tornillo Lámina Pan Philips Zincado 12X2 6 Und Fixser - Homecenter.com.co",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://www.ferragro.com/collections/ferreteria",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Ferretería en Colombia - Todo para tus Proyectos en un Solo Lugar — Ferragro",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-fercar",
+      "sourceUrl": "https://tuercasypernos.co/products/extractor-de-tornillos",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "EXTRACTOR DE TORNILLOS 5 PIEZAS\n – Tuercas y Pernos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-corbeta",
+      "sourceUrl": "https://www.corbeta.com.co/ferreteria/materiales-industriales/abrasivos/lijas/lija-abra-agu-120de9-x11-50ud.html",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Abracol Lija de agua uso automotriz 9\" x 11\" - Lijas - Abrasivos",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-mauro",
+      "sourceUrl": "https://ferreteriamauro.com/marca/sata/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "SATA",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-profesionales-industriales/electrica/taladro-electrica/taladro-tp350-davinci-3-8-500w-drywall/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Taladro Drywall Davinci TP350 3/8 500W | PaloquemaoOnline",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/corte/taladrado-corte/broca-acero-rapido-hss/broca-cilindrica-en-mm-a002/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Broca Cilíndrica en Mm A002 Jojac | Corte Industrial",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-profesionales-industriales/manual/martillo/martillo-stanley-54-532-compo-cast-ball-pein-32-oz-antirrebote-profesional/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Martillo Antirrebote Stanley 54-532 32 Oz | B2B",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/corte/taladrado-corte/broca-hss-juego/juego-de-brocas-hss-25-piezas-1-a-13-mm-x-1-64%e2%80%b3-hepyc-1172",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Juego de Brocas HSS 25 Piezas 1 a 13 mm x 1/64″ Hepyc 1172",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-paloquemao-online",
+      "sourceUrl": "https://paloquemaoonline.com/tienda/herramientas-agricolas-agro/paladragas-y-palas/pala/pala-cuadrada-t-2000-mango-largo-45-truper-17176/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Pala Cuadrada Truper T-2000 Mango Largo 45\" | 17176",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-rhino",
+      "sourceUrl": "https://rhino.com.co/tienda/page/2/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Tienda - Página 2 de 420",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-globaltools",
+      "sourceUrl": "https://globaltoolscompaniaferretera.com/products/tuberia-pvc-presion-rde13-5-315psi",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Tubería PVC presión RDE 13.5, 315 PSI",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-sociedad-mg",
+      "sourceUrl": "https://sociedadferreteramg.com/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Home Improvement - Sociedad Ferretera MG",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-invercrisan",
+      "sourceUrl": "https://invercrisan.com/producto/pintura-spray-ultracraft-truper",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Pintura en aerosol Ultracraft Truper",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tustechos",
+      "sourceUrl": "https://tustechos.com/product/teja-metalica-super-1000-calibre-30/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Teja Metálica – Super 1000 – Calibre 30 – Tustechos.com",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-supermezclas",
+      "sourceUrl": "https://supermezclascol.com/mapei.html",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Catálogo de Mapei - Impermeabilizantes",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-supermezclas",
+      "sourceUrl": "https://supermezclascol.com/vinilos.html",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Catálogo de Vinilos - Supermezclas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-supermezclas",
+      "sourceUrl": "https://supermezclascol.com/index.html",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Distribuidor Mayorista de Pinturas, Disolventes y Herramientas en Bogotá | Supermezclas",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-shoppingpaint",
+      "sourceUrl": "https://shoppingpaint.com/product/ggb-2020-agb-600cc-froilan-gravedad-pistola-plastica",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "GGB | 2020-AGB (600CC) FRÓILAN GRAVEDAD PISTOLA PLASTICA",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ilumax",
+      "sourceUrl": "https://ilumax.com.co/producto/reflector-led-30w-nova-luz-verde/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Reflector LED 30W Nova Luz Verde - ILUMAX",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-strom",
+      "sourceUrl": "https://www.grupostrom.com/producto/lampara-strom-40w-lineal-blanco-4100k",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Lámpara Strom 40W Lineal Blanco 4100K",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-strom",
+      "sourceUrl": "https://www.grupostrom.com/producto/panel-strom-60x60-48w-3500k/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "PANEL STROM 60X60 48W – Strom",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bombillo-par30-8644",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "BOMBILLO PAR 30 LED 8W LUZ DÍA 6500K | | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/colors-smart-9495",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "BOMBILLO A19 SMART DIMERIZABLE LED 8W LUZ SELECCIONABLE (3000K - 4000K - 6500K - RGB) | COLORS SMART | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/brighton-vi-8654",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "PANEL EMPOTRADO LED 6W | BRIGHTON VI | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-tecnolite",
+      "sourceUrl": "https://tecnolitecolombia.co/producto/bucaramanga-vi-8435",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "PANEL DE INCRUSTAR LED 6W LUZ CÁLIDA 3000K | BUCARAMANGA VI | Tecnolite Colombia",
+      "reference": null,
+      "productId": null,
+      "status": "NEEDS_REVIEW",
+      "issues": []
+    },
+    {
+      "source": "src-ecolite",
+      "sourceUrl": "https://www.ecolite.com.co/",
+      "consultedAt": "2026-12-11T21:55:12.657Z",
+      "originalProductName": "Ecolite: luces LED e iluminación para hogar, proyectos e industria en Colombia",
       "reference": null,
       "productId": null,
       "status": "NEEDS_REVIEW",
