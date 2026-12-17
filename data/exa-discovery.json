@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "consultedAt": "2026-12-16T15:56:08.618Z",
+  "consultedAt": "2026-12-17T11:38:30.907Z",
   "status": "FAILED",
   "sourcesQueried": 51,
   "successfulQueries": 0,
@@ -7293,5 +7293,5 @@
     }
   ],
   "fallbackResultsAdded": 0,
-  "lastMergedAt": "2026-12-16T15:56:10.221Z"
+  "lastMergedAt": "2026-12-17T11:38:32.471Z"
 }
